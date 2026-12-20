@@ -1,0 +1,5 @@
+.env
+.directory
+.vscode
+__pycache__
+shop.zip
